@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/c952d48d-49e4-4fca-8813-ffc84d3c0175?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # Micro Gameboy
 
 <img src="assets/render front.png" width="800" alt="Micro Gameboy"/>
